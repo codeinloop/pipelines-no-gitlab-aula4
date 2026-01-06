@@ -9,5 +9,4 @@ default:
 
 consome_cache:
   script:
-    - mkdir -p node_modules/depenenciaa
-    - touch node_modules/depenenciaa/a.txt
+    - echo "ola mundo"
