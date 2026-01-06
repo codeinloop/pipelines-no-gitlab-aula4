@@ -1,12 +1,12 @@
 default:
   cache:
     - key:
-        files:
-          - package.json
+        - file.lock
       paths:
-      - log.txt
+      - node_modules
 
 
 consome_cache:
   script:
-    - echo "ola Mundo" > log.txt
+    - mkdir -p node_modules/depenenciaa
+    - touch node_modules/depenenciaa/a.txt
