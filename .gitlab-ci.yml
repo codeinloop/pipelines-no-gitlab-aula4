@@ -1,7 +1,8 @@
 default:
   cache:
     - key:
-        - file.lock
+        files:
+          - file.lock
       paths:
       - node_modules
 
