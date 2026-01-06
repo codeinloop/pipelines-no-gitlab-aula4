@@ -4,7 +4,8 @@ default:
         files:
           - file.lock
       paths:
-      - node_modules
+      - file.lock
+
 
 
 consome_cache:
