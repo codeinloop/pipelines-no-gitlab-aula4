@@ -1,8 +1,9 @@
 default:
   cache:
     - key:
-        files:
-          - file.lock
+        files_commits:
+            - file.lock
+
       paths:
       - file.lock
 
