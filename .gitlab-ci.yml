@@ -2,7 +2,7 @@ default:
   cache:
     - key:
         files:
-          package.json
+          - package.json
       paths:
       - log.txt
 
