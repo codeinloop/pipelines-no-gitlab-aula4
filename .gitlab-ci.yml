@@ -1,0 +1,10 @@
+default:
+  cache:
+    - key: "cache_simples"
+  path:
+  - log.txt
+
+  
+consome_cache:
+  script:
+    - echo "ola Mundo" > log.txt
