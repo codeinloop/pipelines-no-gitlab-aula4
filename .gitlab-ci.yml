@@ -3,12 +3,18 @@ default:
     - key:
         files_commits:
             - file.lock
-
       paths:
-      - file.lock
+        - file.lock
+      when: always
+      policy: pull
 
 
 
 consome_cache:
+  cache: []
   script:
     - echo "ola mundo"
+
+consome_cacheb:
+  script:
+    - exit 1
