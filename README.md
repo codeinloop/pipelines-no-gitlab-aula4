@@ -1,6 +1,6 @@
 # Aula 4 - Cache
 
-Código da aula 4 do curso [Pipelines no GitLab: Do Zero ao Deploy](https://gitlab.com/codeinloop/pipelines-no-gitlab-do-zero-ao-deploy).
+Código da aula 4 do curso [Pipelines no GitLab: Do Zero ao Deploy](https://gitlab.com/codeinloop/cursos/pipelines-no-gitlab).
 
 Vídeo: [GitLab #04 — Acelerando sua CI com Cache](https://www.youtube.com/watch?v=FtX-fY6WjX8&list=PLK0fVySRgvBnhMsFpWc74QJEMK4wNJ0U-)
 
